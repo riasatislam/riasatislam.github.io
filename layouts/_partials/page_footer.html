@@ -1,0 +1,25 @@
+<div class="max-w-prose print:hidden">
+  {{ if and (eq .Section "blog") .Params.newsletter_signup }}
+    <section aria-labelledby="blog-signup-title" class="not-prose my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-700 dark:bg-slate-900 sm:p-6">
+      <h2 id="blog-signup-title" class="text-xl font-semibold text-slate-900 dark:text-white">Get new posts by email</h2>
+      <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Subscribe for occasional updates on AI, Islamic computing and technology for communities.</p>
+      <form id="blog-newsletter" name="blog-newsletter" method="post" action="{{ "newsletter/subscribed/" | relURL }}" data-netlify="true" netlify-honeypot="bot-field" class="mt-4" aria-describedby="blog-signup-privacy">
+        <input type="hidden" name="form-name" value="blog-newsletter">
+        <p hidden><label>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label for="blog-signup-email" class="block text-sm font-semibold text-slate-900 dark:text-white">Email address</label>
+        <div class="mt-1 flex flex-col gap-2 sm:flex-row">
+          <input id="blog-signup-email" type="email" name="email" autocomplete="email" required maxlength="254" class="min-w-0 flex-1 rounded-lg border border-slate-400 bg-white px-3 py-2 text-slate-900 focus-visible:outline-2 focus-visible:outline-primary-600 dark:border-slate-600 dark:bg-slate-950 dark:text-white">
+          <button type="submit" class="rounded-lg bg-primary-700 px-4 py-2 font-semibold text-white hover:bg-primary-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600">Subscribe</button>
+        </div>
+        <p id="blog-signup-privacy" class="mt-3 text-sm text-slate-700 dark:text-slate-300">Your email is used for blog updates. You can <a href="mailto:riasat.islam@qmul.ac.uk?subject=Unsubscribe%20from%20blog%20updates" class="underline">request removal</a> at any time.</p>
+      </form>
+    </section>
+  {{ end }}
+
+  {{ partial "tags" . }}
+  {{ partial "components/page_sharer" . }}
+  {{ partial "page_author" . }}
+  {{ partial "components/next-in-series" . }}
+  {{ partial "page_related" . }}
+  {{ partial "comments" . }}
+</div>

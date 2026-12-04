@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Lecturer
+role: Lecturer in Computer Science
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -93,6 +93,11 @@ work:
     summary: |2-
       Responsibilities include:
       - Teaching Intro to AI, Reasoning and Agents, Cloud Computing and Software Engineering
+  - position: Director
+    company_name: Marsoos
+    company_url: 'https://marsoos.com/'
+    summary: |
+      [Marsoos](https://marsoos.com/), formerly Greentech Apps Limited, helps mission-led organisations design, build and maintain digital products.
   - position: Co-Founder
     company_name: Greentech Apps Foundation
     company_url: 'https://gtaf.org'
@@ -100,10 +105,7 @@ work:
     date_start: 2015-09-15
     date_end: ''
     summary: |
-      Responsibilities include:
-      - Lead the R&D team
-      - Develop Islamic educational tools using state-of-the-art technology
-      - Ensure the organization delivers on its vision and mission
+      Leads research and development on Islamic learning tools. The foundation reports over 7.5 million users and more than 15 million downloads of its Al Quran app. [Greentech Apps Foundation figures](https://gtaf.org/support/what-do-you-need-to-know-about-gtaf-foundation/)
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
@@ -179,5 +181,8 @@ languages:
 
 ## About Me
 
-Dr Riasat Islam is a researcher and academic passionate about using technology to improve healthcare, well-being, and education. Currently a Lecturer at the School of Electronic Engineering and Computer Science, Queen Mary University of London, his research centres around Human Computer Interaction, Artificial Intelligence and Islamic Computing. He made contributions, including high-impact journal publication and a software launch. This work has
-led to knowledge transfer and consultancy with a medical device startup. Additionally, he has co-founded the [Greentech Apps Foundation](https://gtaf.org), a software non-profit with 3M+ users worldwide. He aims to create tech solutions that empower individuals and foster positive societal change.
+Dr Riasat Islam is a Lecturer in Computer Science at Queen Mary University of London. His research spans human–computer interaction, artificial intelligence and Islamic computing, with applications in education, healthcare and wellbeing. His doctoral work on wearable technology for rehabilitation led to published research, software development and consultancy with a medical device startup.
+
+He is a Director at Marsoos, where he helps mission-led organisations design and build digital products. [Marsoos](https://marsoos.com/)
+
+He co-founded Greentech Apps Foundation, a UK charity that builds tools for Islamic learning. The foundation reports more than 7.5 million users and over 15 million downloads of its Al Quran app. [Greentech Apps Foundation figures](https://gtaf.org/support/what-do-you-need-to-know-about-gtaf-foundation/)
