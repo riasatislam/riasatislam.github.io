@@ -8,7 +8,7 @@ url: "/blog/ai-mosque-management/"
 authors:
   - admin
 image:
-  alt_text: "AI for Mosque Management. Two people in conversation under a mosque arch, with a phone resting on the table."
+  alt_text: "AI for Mosque Management. Two faceless figures sit in conversation under a mosque arch, with a phone resting on the table."
 newsletter_signup: true
 summary: "How mosque committees can improve access to trusted guidance, support volunteers and decide where AI can help without compromising privacy."
 description: "How mosque committees can improve access to trusted guidance, support volunteers and decide where AI can help without compromising privacy."
