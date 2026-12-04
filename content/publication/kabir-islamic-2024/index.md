@@ -4,11 +4,11 @@ authors:
 - Mohsinul Kabir
 - Mohammad Ridwan Kabir
 - Riasat Islam
-date: '2025-12-17'
+date: '2026-08-03'
 publishDate: '2024-06-08T08:19:23.948844Z'
 publication_types:
 - article-journal
-publication: '*International Journal of Human-Computer Interaction*'
+publication: '*International Journal of Human-Computer Interaction*, 42(15), 12200–12228'
 hugoblox:
   ids:
     doi: 10.1080/10447318.2025.2595545
@@ -32,5 +32,7 @@ links:
 - name: DOI
   url: https://doi.org/10.1080/10447318.2025.2595545
 - name: arXiv
-  url: http://arxiv.org/abs/2402.02061
+  url: https://arxiv.org/abs/2402.02061
 ---
+
+First published online on 17 December 2025.

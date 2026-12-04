@@ -7,7 +7,7 @@ date: '2026-07-03'
 publishDate: '2026-07-10T00:00:00+01:00'
 publication_types:
 - manuscript
-publication: '*Zenodo preprint*'
+publication: '*Preprint (Zenodo and arXiv)*'
 hugoblox:
   ids:
     doi: 10.5281/zenodo.21144826
@@ -17,4 +17,10 @@ links:
   url: https://doi.org/10.5281/zenodo.21144826
 - name: Zenodo
   url: https://zenodo.org/records/21144826
+- name: arXiv
+  url: https://arxiv.org/abs/2608.20364
+- name: PDF
+  url: https://arxiv.org/pdf/2608.20364
+- name: ResearchGate
+  url: https://www.researchgate.net/publication/413549347_Hadith_computational_science_in_the_age_of_large_language_models_a_critical_narrative_review
 ---
