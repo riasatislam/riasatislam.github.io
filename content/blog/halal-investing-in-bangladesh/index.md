@@ -11,7 +11,9 @@ tags:
   - Investing
 categories:
   - Personal Finance
-draft: true
+image:
+  alt_text: "A hand stacks coins on a savings ledger overlooking rice fields and a river in Bangladesh."
+draft: false
 ---
 
 Would you put Tk 10 lakh into an account that promises to give you Tk 20 lakh in ten years? It sounds reassuring. You know the date, you know the amount, and you can explain the arrangement to your family in one sentence. But suppose the things that cost your family Tk 10 lakh today cost nearly Tk 23 lakh by then. The bank could keep its promise to the last taka and you would still come home with less.
